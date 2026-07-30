@@ -2,7 +2,7 @@
 <h3 align="center">AI/ML Researcher · Full-Stack Developer · CSE Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Federated+Learning+%26+Computer+Vision+Researcher;ASP.NET+%7C+PHP+%7C+Flutter+%7C+Python+Developer;Building+ML-powered+products+end-to-end" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&%26+Computer+Vision+Researcher;ASP.NET+%7C+PHP+%7C+Flutter+%7C+Python+Developer;Building+ML-powered+products+end-to-end" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -19,29 +19,7 @@
 - 🌱 Currently juggling multiple research papers alongside full-stack and mobile projects
 - 📍 Based in Gazipur, Dhaka, Bangladesh
 
----
 
-### 🔬 Research Focus
-
-| Project | Description |
-|---|---|
-| **Gastro-SFU** | Federated transfer learning framework for polyp/GERD classification using ResNet50 with Staged Federated Unfreezing across simulated non-IID clients — 98.70% accuracy, with a full FastAPI + Flutter app for Grad-CAM–backed clinical suggestions |
-| **MSCAFreshNet** | MobileNetV3-Large + a custom Multi-Scale Cross-Attention module for 6-class fruit freshness classification, targeting the ICCA conference at AIUB |
-| **Legal Document Clustering** | Unsupervised clustering of ~9,000 legal documents using TF-IDF + Legal-BERT, UMAP, and KMeans/HDBSCAN/Agglomerative methods, published as IEEE and ACL-format papers |
-
----
-
-### 🚀 Selected Projects
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **AIUB Boi-Point** | ASP.NET Core MVC, EF Core, Identity | Second-hand book exchange platform for AIUB students |
-| **Portfolio + CMS** | PHP MVC | Deployed portfolio site with a full admin CMS for dynamic content |
-| **Expense Tracker** | Flutter | Mobile app refactored into a clean, layered architecture |
-| **Task Manager API** | FastAPI, JWT | RESTful task manager built for a Python internship application |
-| **Pneumonia Detection** | VGG16, ResNet50, Grad-CAM | Chest X-ray classifier with self-supervised pre-training and mixed precision |
-| **Hybrid ViT-CNN Pipeline** | PyTorch | Vision Transformer + CNN hybrid pipeline for fruit freshness classification |
-| **JARVIS-style Assistant** | Python, Gemini API | Voice assistant with conversational AI integration |
 
 ---
 
